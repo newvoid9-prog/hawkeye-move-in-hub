@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 BASE_URL = "https://newvoid9-prog.github.io/hawkeye-move-in-hub/"
-UPDATED = "2026-10-27"
+UPDATED = "2026-11-30"
 NOTICE = ("This is a fictional website created for educational purposes as part of "
           "MKTG:4400 at the University of Iowa. It is not a real business.")
 
@@ -46,6 +46,12 @@ PAGES = [
         "crumb": "Dorm Costs",
         "title": "University of Iowa Dorm Costs 2026-27: Room and Meal Plan Prices | Hawkeye Move-In Hub",
         "description": "What University of Iowa dorms cost in 2026-27: room rates by hall and room type, every meal plan price, a yearly cost calculator, and the fees people forget.",
+    },
+    {
+        "file": "mayflower-hall.html",
+        "crumb": "Mayflower Hall",
+        "title": "Mayflower Hall, Iowa City: Rooms, Cost and Honest Pros and Cons | Hawkeye Move-In Hub",
+        "description": "Mayflower Hall at the University of Iowa: suite bathrooms, in-suite kitchens, 2026-27 room rates, the Block 50 meal plan math, walk times and bus routes, and who should pick it.",
     },
     {
         "file": "make-friends-before-college.html",
@@ -220,7 +226,7 @@ def render(page):
     <div class="wrap">
       <div>
         <p class="footer-brand">Hawkeye Move-In Hub</p>
-        <p>A student-written guide for admitted University of Iowa students, from acceptance to move-in day. Hawkeye Move-In Hub is not affiliated with the University of Iowa. Always confirm deadlines and rates with University Housing and Dining. Last updated October 27, 2026.</p>
+        <p>A student-written guide for admitted University of Iowa students, from acceptance to move-in day. Hawkeye Move-In Hub is not affiliated with the University of Iowa. Always confirm deadlines and rates with University Housing and Dining. Last updated November 30, 2026.</p>
       </div>
       <nav aria-label="Footer navigation">
         <ul>
