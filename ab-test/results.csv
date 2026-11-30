@@ -1,0 +1,201 @@
+trial,version,rating,model_used,started,is_error,raw_output
+1,B,6,claude-haiku-5-5,2026-11-30T11:27:00-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical plan (find people on class Instagram pages, vet them with the 12 questions and a video call, then make a mutual request in the official housing roommate search) that fits my situation, though I'd confirm deadlines with University Housing since the site isn't affiliated with Iowa."
+2,B,6,claude-haiku-5-5,2026-11-30T11:27:07-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people, vet them with specific questions and a video call, then make a mutual request in the official housing search), and it sends me to University Housing to confirm details, though the footer's ""fictional website"" disclaimer makes me want to verify it before relying on it."
+3,B,6,claude-haiku-5-5,2026-11-30T11:27:12-06:00,False,"Rating: 6
+Reason: The page gives a concrete, practical plan (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official university roommate search), which is exactly what I need before housing assignments."
+4,A,6,claude-haiku-5-5,2026-11-30T11:27:16-06:00,False,"Rating: 6
+Reason: The page gives practical, actionable steps, such as confirming matches through the official roommate search, vetting with a video call, and agreeing on halls first, which are exactly what I need before housing assignments are made."
+5,B,6,claude-haiku-5-5,2026-11-30T11:27:22-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official roommate search), which is exactly what I need, though I would confirm the fee and deadlines with University Housing before relying on them."
+6,B,6,claude-haiku-5-5,2026-11-30T11:27:27-06:00,False,"Rating: 6
+Reason: The page gives concrete steps, like using the university's official roommate search, the 12 questions to ask, and a video call, that match what I need to do before housing assignments, though I'd still confirm the details with University Housing since this site is not affiliated with the university."
+7,A,6,claude-haiku-5-5,2026-11-30T11:27:32-06:00,False,"Rating: 6
+Reason: The page gives practical steps I can act on right away, like using the official roommate search, vetting matches with a video call and a list of questions, and comparing halls before I commit, though I'd still check details with University Housing and Dining."
+8,A,6,claude-haiku-5-5,2026-11-30T11:27:36-06:00,False,"Rating: 6
+Reason: The page clearly explains that a roommate request only counts when both students make it in the official housing system, and its 12 questions and red-flag list give me a practical way to vet matches before I commit, though I'd still confirm details with University Housing and Dining since the site isn't affiliated with Iowa."
+9,A,6,claude-haiku-5-5,2026-11-30T11:27:42-06:00,False,"Rating: 6
+Reason: The page clearly explains how the official mutual-request roommate search works, gives a concrete list of questions to vet a match, and offers a sensible fallback to a random roommate, all of which I need before housing assignments."
+10,B,6,claude-haiku-5-5,2026-11-30T11:27:46-06:00,False,"Rating: 6
+Reason: The page gives a concrete, step-by-step plan (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing search), though I'd confirm the details with University Housing since this site is unaffiliated with the university."
+11,A,6,claude-haiku-5-5,2026-11-30T11:27:52-06:00,False,"Rating: 6
+Reason: The page explains the official roommate request process, gives concrete vetting questions and red flags, and tells me to use class Instagram pages to find people, which is exactly the help I need before housing assignments, though I'd still verify deadlines with University Housing directly."
+12,B,6,claude-haiku-5-5,2026-11-30T11:27:57-06:00,False,"Rating: 6
+Reason: The page gives practical steps I can act on right away, like vetting people with a video call and making the match official in the university's roommate search, though I'd confirm the details on University Housing's own site since this is a student-written guide."
+13,A,6,claude-haiku-5-5,2026-11-30T11:28:02-06:00,False,"Rating: 6
+Reason: The page explains how the official Iowa roommate search works, gives a practical list of questions to vet a match, and offers a clear fallback to random assignment, though its generic advice and ""fictional website"" disclaimer make me want to verify details with University Housing before relying on it."
+14,B,6,claude-haiku-5-5,2026-11-30T11:28:08-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing search), which fits my situation of knowing no one in my class yet."
+15,B,6,claude-haiku-5-5,2026-11-30T11:28:12-06:00,False,"Rating: 6
+Reason: As an incoming student with no one in my class to room with, I would likely follow this page's step-by-step approach of finding people on class pages, vetting them with the questions and a video call, and making a mutual request in the official housing system."
+16,A,6,claude-haiku-5-5,2026-11-30T11:28:17-06:00,False,"Rating: 6
+Reason: The page gives practical steps I can use right away, like the official mutual-request roommate search, the 12 questions to ask before committing, and the red flags to watch for, though it doesn't list specific people or classes to contact, so I'd still need to find candidates myself."
+17,A,6,claude-haiku-5-5,2026-11-30T11:28:22-06:00,False,"Rating: 6
+Reason: The page explains how the official mutual-request system works, gives concrete vetting questions and red flags, and offers a sensible fallback to random assignment, so I would almost certainly follow it, though I'd confirm details with University Housing since the page itself says it isn't affiliated with the university."
+18,B,5,claude-haiku-5-5,2026-11-30T11:28:27-06:00,False,"Rating: 5
+Reason: The advice is practical and matches the official process (mutual requests in the university's roommate search, a video call, a list of questions), but the ""fictional website"" disclaimer and the note that it isn't affiliated with Iowa make me less willing to rely on it without checking University Housing directly."
+19,B,6,claude-haiku-5-5,2026-11-30T11:28:32-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing roommate search), which is exactly what I need, though I'd still double-check deadlines with University Housing."
+20,A,6,claude-haiku-5-5,2026-11-30T11:28:36-06:00,False,"Rating: 6
+Reason: The page gives practical steps I need right now, like using the official roommate search, vetting matches with a video call and a list of questions, and knowing when to go random, though I'd still confirm deadlines with University Housing and Dining."
+21,B,6,claude-haiku-5-5,2026-11-30T11:28:41-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (vet candidates with specific questions and a video call, then make the match official in the university's roommate search) that fits my situation, though I would confirm deadlines and rules with University Housing since this is a third-party site."
+22,A,6,claude-haiku-5-5,2026-11-30T11:28:47-06:00,False,"Rating: 6
+Reason: The page gives concrete steps for my situation, like using the official mutual roommate request, vetting matches with a question list and a video call, and choosing random assignment as a fallback, though I'd still confirm details with University Housing since the site says it isn't affiliated with the university."
+23,A,6,claude-haiku-5-5,2026-11-30T11:28:53-06:00,False,"Rating: 6
+Reason: The page gives concrete, actionable steps for finding a roommate, like using the official mutual-request search, vetting matches with a list of 12 questions and a video call, and agreeing on top halls first, which I can start doing right away before housing assignments are made."
+24,B,6,claude-haiku-5-5,2026-11-30T11:28:58-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical plan (find people on class pages, vet them with the questions and a video call, then make a mutual request in the official university roommate search), and I would follow it, though I might not go as far as the 12-question checklist."
+25,A,6,claude-haiku-5-5,2026-11-30T11:29:03-06:00,False,"Rating: 6
+Reason: The page explains how the official roommate request works, gives a concrete list of questions to vet a match, and makes clear that going random is a reasonable choice, which directly fits my need to find a roommate before housing assignments."
+26,B,6,claude-haiku-5-5,2026-11-30T11:29:08-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then send a mutual request in the official housing search) that fits exactly what I need before assignments, though I'd confirm details like deadlines with University Housing since this isn't an official site."
+27,A,6,claude-haiku-5-5,2026-11-30T11:29:14-06:00,False,"Rating: 6
+Reason: The page explains how the official Iowa roommate request process works, gives practical questions to vet a match and red flags to watch for, and offers a clear fallback of going random, all of which fit my situation of needing a roommate before I know anyone in my class."
+28,B,6,claude-haiku-5-5,2026-11-30T11:29:19-06:00,False,"Rating: 6
+Reason: The page gives concrete, practical steps (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official university roommate search), which is exactly what I need since I don't know anyone in my class yet, though the disclaimer that the site is fictional makes me hesitant to fully trust it."
+29,B,6,claude-haiku-5-5,2026-11-30T11:29:24-06:00,False,"Rating: 6
+Reason: The page gives a practical, step-by-step process (vet people with the 12 questions and a video call, then make a mutual request in the official housing roommate search), though I'd confirm the deadlines and procedure with University Housing since the site says it isn't affiliated with the university."
+30,B,6,claude-haiku-5-5,2026-11-30T11:29:29-06:00,False,"Rating: 6
+Reason: The page gives me a concrete path (find people on class Instagram pages, vet them with the 12 questions and a video call, then make the match official in the university's roommate search), which is exactly what I need since I don't know anyone in my class yet."
+31,B,6,claude-haiku-5-5,2026-11-30T11:29:34-06:00,False,"Rating: 6
+Reason: The page gives a concrete, practical process (vet roommates with specific questions and a video call, then make a mutual request in the official housing search), which I would follow, though I'd still confirm details with University Housing since the site is not affiliated with the university."
+32,B,6,claude-haiku-5-5,2026-11-30T11:29:39-06:00,False,"Rating: 6
+Reason: The page gives a concrete, step-by-step plan (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official housing search) that fits my situation, though I'd still confirm details with University Housing since the site is unaffiliated with the university."
+33,B,6,claude-haiku-5-5,2026-11-30T11:29:44-06:00,False,"Rating: 6
+Reason: The page gives a concrete, sensible process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing search) that fits exactly what I need before assignments, though I'd still verify deadlines with University Housing since the site says it isn't affiliated with the university."
+34,B,6,claude-haiku-5-5,2026-11-30T11:29:49-06:00,False,"Rating: 6
+Reason: The page gives me a concrete, step-by-step plan for my exact situation (finding people on class Instagram pages, vetting them with questions and a video call, then making a mutual request in the official housing search), though I would confirm deadlines and the process with University Housing since the site is not affiliated with the university."
+35,B,6,claude-haiku-5-5,2026-11-30T11:29:54-06:00,False,"Rating: 6
+Reason: The page gives practical steps I can act on, like vetting candidates with the 12 questions and a video call, then making the match official in the University Housing roommate search, though I would confirm details with University Housing since the site is not affiliated with Iowa."
+36,A,6,claude-haiku-5-5,2026-11-30T11:29:59-06:00,False,"Rating: 6
+Reason: The page lays out the official roommate-request process, a practical vetting checklist, and a fallback to random assignment, all of which fit my situation, though I'd confirm the details with University Housing and Dining since the site says it isn't affiliated with Iowa."
+37,A,6,claude-haiku-5-5,2026-11-30T11:30:05-06:00,False,"Rating: 6
+Reason: The page gives practical steps, like using the official roommate search, vetting matches with a list of questions, and agreeing on top halls first, which is exactly what I need before housing assignments, though I would still cross-check its deadlines and details with University Housing."
+38,B,6,claude-haiku-5-5,2026-11-30T11:30:10-06:00,False,"Rating: 6
+Reason: The page gives a clear, step-by-step process (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official housing roommate search) that fits my situation, though I would confirm deadlines and the process with University Housing since the site is not affiliated with Iowa."
+39,B,6,claude-haiku-5-5,2026-11-30T11:30:15-06:00,False,"Rating: 6
+Reason: The page gives practical steps I can act on right away, including where to find candidates, a list of questions to vet them, a video call, and the official mutual-request process, so I would likely follow most of it."
+40,A,6,claude-haiku-5-5,2026-11-30T11:30:19-06:00,False,"Rating: 6
+Reason: The page gives concrete steps for the official roommate search, a useful list of questions to vet a match, and a clear fallback to random assignment, which is exactly what I need before housing assignments are made."
+41,A,6,claude-haiku-5-5,2026-11-30T11:30:23-06:00,False,"Rating: 6
+Reason: The page gives concrete, practical steps (a mutual request in the official housing search, a list of questions to ask before committing, and red flags to watch for), though the disclaimer that it is a fictional, unaffiliated site makes me want to confirm the process with University Housing and Dining before relying on it."
+42,B,6,claude-haiku-5-5,2026-11-30T11:30:29-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, make it official in the university's roommate search, and go random if nothing clicks) that matches what I need before housing assignments, though I'd confirm the details with University Housing since the site is not affiliated with Iowa."
+43,A,6,claude-haiku-5-5,2026-11-30T11:30:34-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (mutual requests in the official search, a list of vetting questions, a video call before committing, and random assignment as a fallback), which is exactly what I need, though I'd still verify deadlines and details with University Housing since the site says it isn't affiliated with Iowa."
+44,A,6,claude-haiku-5-5,2026-11-30T11:30:39-06:00,False,"Rating: 6
+Reason: The page clearly explains how the official mutual roommate request works, gives a concrete list of questions to vet a match, and lists red flags, which is exactly what I need before I start contacting people from my class."
+45,A,6,claude-haiku-5-5,2026-11-30T11:30:44-06:00,False,"Rating: 6
+Reason: The page clearly explains how the official mutual-request roommate search works, gives a practical list of questions to vet a match, and covers red flags and when to pick a random roommate, which is exactly what I need before housing assignments."
+46,B,6,claude-haiku-5-5,2026-11-30T11:30:49-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process for a student with no contacts (find people on class Instagram pages, vet them with the questions and a video call, then make a mutual request in the official housing system), and it also offers a safe fallback of going random."
+47,B,6,claude-haiku-5-5,2026-11-30T11:30:54-06:00,False,"Rating: 6
+Reason: The page gives concrete, practical steps (the 12 questions, the mutual request in the official roommate search, and the advice to go random if nothing clicks), though I'd still confirm the process with University Housing because the site is unaffiliated and labeled as fictional."
+48,B,6,claude-haiku-5-5,2026-11-30T11:30:59-06:00,False,"Rating: 6
+Reason: The page gives a practical plan (find people on class pages, vet them with specific questions and a video call, then send a mutual request in the official housing search), but it's an unaffiliated site, so I'd confirm the process with University Housing before relying on it."
+49,A,6,claude-haiku-5-5,2026-11-30T11:31:04-06:00,False,"Rating: 6
+Reason: The page gives a clear process, including the official mutual-request roommate search, a list of questions to vet matches, and a fallback to random assignment, which I would use, though it doesn't say how to find matches beyond general class Instagram pages."
+50,B,6,claude-haiku-5-5,2026-11-30T11:31:09-06:00,False,"Rating: 6
+Reason: The page gives a concrete, step-by-step process (find people on class Instagram pages, vet them with the questions and a video call, then send a mutual request in the official roommate search) that fits my situation, though I would confirm the details with University Housing since this is a third-party site."
+51,A,6,claude-haiku-5-5,2026-11-30T11:31:14-06:00,False,"Rating: 6
+Reason: The page gives a concrete, practical path (the official mutual roommate request, a checklist of habits to vet a match, red flags, and a fallback to random assignment) that fits my situation, though I'd confirm deadlines and the request process directly with University Housing and Dining since the site says it isn't affiliated with the university."
+52,B,6,claude-haiku-5-5,2026-11-30T11:31:20-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical plan (use the official University Housing roommate search, vet candidates with the 12 questions and a video call, and go random if nothing clicks) that fits exactly what I need before housing assignments, though I'd confirm the details with University Housing since this is an unaffiliated guide."
+53,A,6,claude-haiku-5-5,2026-11-30T11:31:25-06:00,False,"Rating: 6
+Reason: The page clearly explains the official mutual-request roommate search, gives practical questions to vet a match, and offers a sensible fallback of going random, all of which I would use, though the ""Class of 2031"" references and the fictional-site disclaimer make me want to confirm details with University Housing directly."
+54,A,6,claude-haiku-5-5,2026-11-30T11:31:30-06:00,False,"Rating: 6
+Reason: The page gives practical steps I need right now, like using the official mutual roommate request, a list of questions to vet matches, and a clear option to go random, though I'd still confirm details with University Housing and Dining since the site isn't affiliated with the university."
+55,A,6,claude-haiku-5-5,2026-11-30T11:31:35-06:00,False,"Rating: 6
+Reason: The page clearly explains how the official mutual-request roommate search works, gives a practical list of questions and red flags to vet matches, and points to class Instagram pages where I can find people, so I would follow most of it."
+56,B,6,claude-haiku-5-5,2026-11-30T11:31:40-06:00,False,"Rating: 6
+Reason: The page gives practical, step-by-step advice that fits my situation (finding a roommate before housing assignments, using the official roommate search, and having a random-assignment fallback), so I would likely follow most of it."
+57,B,6,claude-haiku-5-5,2026-11-30T11:31:45-06:00,False,"Rating: 6
+Reason: The page gives a concrete, step-by-step process (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official housing search) that matches exactly what I need as a student with no one to room with yet."
+58,A,6,claude-haiku-5-5,2026-11-30T11:31:50-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process for a deadline I face (use the official mutual roommate search, vet matches with a set of questions and a video call, and go random if nothing clicks), so I would likely follow most of it."
+59,B,6,claude-haiku-5-5,2026-11-30T11:31:55-06:00,False,"Rating: 6
+Reason: The page gives a clear, step-by-step plan (find people on class Instagram pages, vet them with the 12 questions and a video call, then send a mutual request in the official housing roommate search), which is exactly what I need before housing assignments, though I'd still confirm the details with University Housing since this is a third-party site."
+60,B,6,claude-haiku-5-5,2026-11-30T11:32:00-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (vet candidates with its questions and a video call, make a mutual request in the official roommate search, and go random if nothing clicks) that fits my situation, though I would confirm the steps and deadlines with University Housing since this site is not affiliated with Iowa."
+61,A,6,claude-haiku-5-5,2026-11-30T11:32:05-06:00,False,"Rating: 6
+Reason: The page gives practical steps I can use right away, like the official roommate search, the 12 vetting questions, and a video call before committing, though I would still confirm deadlines and rules with University Housing and Dining myself."
+62,A,6,claude-haiku-5-5,2026-11-30T11:32:10-06:00,False,"Rating: 6
+Reason: The page gives me concrete, practical steps for finding a roommate before assignments, like using the official mutual-request system, vetting matches with specific questions and a video call, and agreeing on top halls first, though I would confirm deadlines and details directly with University Housing and Dining."
+63,B,6,claude-haiku-5-5,2026-11-30T11:32:15-06:00,False,"Rating: 6
+Reason: The page gives a concrete, official-system process with useful vetting questions and a video-call step that I would follow as someone with no one to room with, though I'd still confirm details directly with University Housing."
+64,B,6,claude-haiku-5-5,2026-11-30T11:32:21-06:00,False,"Rating: 6
+Reason: The page gives clear, practical steps (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official university search) that I can follow before housing assignments are made, though I'd still confirm details with University Housing since the page itself says it's unaffiliated with the university."
+65,B,6,claude-haiku-5-5,2026-11-30T11:32:26-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical plan (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official university roommate search), and I'd still confirm the deadlines and fees with University Housing before relying on it."
+66,A,6,claude-haiku-5-5,2026-11-30T11:32:31-06:00,False,"Rating: 6
+Reason: The page gives me a concrete process (find people on class pages, vet them with specific questions on a video call, then make the mutual request in the official housing system), which I'd likely follow, though I'd confirm the details with University Housing and Dining since the site is not affiliated with Iowa."
+67,A,6,claude-haiku-5-5,2026-11-30T11:32:36-06:00,False,"Rating: 6
+Reason: The page gives concrete steps I can act on, like sending mutual requests in the official roommate search, asking the 12 habit questions over a video call, and agreeing on my top three halls first, though I would confirm deadlines with University Housing and Dining since the guide says it is not affiliated with the university."
+68,A,6,claude-haiku-5-5,2026-11-30T11:32:41-06:00,False,"Rating: 6
+Reason: The page clearly explains the official mutual-request process, gives useful vetting questions, and covers the random-roommate option, all of which I'd use to find a roommate before housing assignments."
+69,B,6,claude-haiku-5-5,2026-11-30T11:32:46-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process for finding a roommate (class Instagram pages, the official university roommate search, a set of vetting questions, and a video call), which is exactly what I need since I don't know anyone in my class yet."
+70,A,6,claude-haiku-5-5,2026-11-30T11:32:52-06:00,False,"Rating: 6
+Reason: The page clearly explains how the official mutual roommate request works, gives a practical list of questions to vet a match, and points to Class of 2031 pages where I can find people, so I would likely follow most of it, though I'd still confirm details with University Housing since the site is not affiliated with Iowa."
+71,B,6,claude-haiku-5-5,2026-11-30T11:32:56-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then make the match official in the university's roommate search) that fits my situation, though its disclaimer that it is a fictional, unaffiliated site would make me verify deadlines and the official search with University Housing."
+72,A,6,claude-haiku-5-5,2026-11-30T11:33:02-06:00,False,"Rating: 6
+Reason: The page gives concrete, practical steps (the official mutual-request system, a list of questions to ask before committing, red flags, and a video call before deciding), and it sensibly suggests going random if no one is a good fit, which is exactly what I need as someone with no contacts in my class."
+73,B,6,claude-haiku-5-5,2026-11-30T11:33:07-06:00,False,"Rating: 6
+Reason: The page gives a concrete, practical process (find people on class pages, vet them with the 12 questions and a video call, then make a mutual request in the official housing roommate search) that I can follow before housing assignments, though I'd confirm details with University Housing since the site isn't affiliated with the university."
+74,A,6,claude-haiku-5-5,2026-11-30T11:33:13-06:00,False,"Rating: 6
+Reason: The page gives practical steps that match my situation, like using the official university roommate search, vetting a match with a video call and the 12 questions, and going random if nothing clicks, though I would confirm the details with University Housing and Dining since the site is not affiliated with Iowa."
+75,B,6,claude-haiku-5-5,2026-11-30T11:33:17-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process for a student with no classmates yet (find people on class pages, vet them with specific questions and a video call, make the match official in the university's search, and fall back to random if nobody fits), and it notes the university's search is the only binding step."
+76,B,6,claude-haiku-5-5,2026-11-30T11:33:23-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class Instagram pages, vet them with specific questions and a video call, then send a mutual request in the official housing search), which is exactly what I need, though I'd still confirm details with University Housing before relying on it."
+77,B,6,claude-haiku-5-5,2026-11-30T11:33:27-06:00,False,"Rating: 6
+Reason: The page gives concrete, usable steps (a 12-question checklist, red flags, and a reminder to make the official mutual request in University Housing's search), which fits my situation, though I'd still confirm details with University Housing because the site isn't affiliated with the university."
+78,A,6,claude-haiku-5-5,2026-11-30T11:33:32-06:00,False,"Rating: 6
+Reason: The page gives practical steps I need, like using the official roommate search, a list of questions to vet matches, and a clear option to go random, though I would confirm details with University Housing and Dining since this site is not affiliated with the university."
+79,A,6,claude-haiku-5-5,2026-11-30T11:33:37-06:00,False,"Rating: 6
+Reason: The page explains the official mutual-request process, gives concrete questions to vet a match, and covers when random assignment is the better choice, all of which I need since I don't know anyone in my class yet."
+80,A,6,claude-haiku-5-5,2026-11-30T11:33:42-06:00,False,"Rating: 6
+Reason: The page gives concrete, practical steps for the University of Iowa roommate search, including a list of questions to ask and a suggestion to video call before committing, which I would use since I need a roommate before housing assignments."
+81,A,6,claude-haiku-5-5,2026-11-30T11:33:48-06:00,False,"Rating: 6
+Reason: The page gives concrete, actionable steps (the 12 questions to ask, red flags, and how the official mutual request works) that fit my situation, though I would confirm the details with University Housing and Dining since this is a third-party site."
+82,A,6,claude-haiku-5-5,2026-11-30T11:33:52-06:00,False,"Rating: 6
+Reason: The page gives me a concrete process (use class Instagram pages to find people, vet them with the 12 questions on a video call, then make a mutual request in the official roommate search), and I'd use it, though I'd confirm details with University Housing and Dining since the site is not affiliated with Iowa."
+83,A,6,claude-haiku-5-5,2026-11-30T11:33:57-06:00,False,"Rating: 6
+Reason: The page gives me a concrete, practical process (use class Instagram pages to find people, vet them with specific questions on a video call, then make a mutual request in the official roommate search), which is what I need before housing assignments, though I'd still confirm deadlines with University Housing and Dining."
+84,A,6,claude-haiku-5-5,2026-11-30T11:34:02-06:00,False,"Rating: 6
+Reason: The page explains how the official mutual roommate request works, gives a concrete list of questions to vet a match, and tells me where to find candidates, which is exactly what I need before housing assignments."
+85,B,6,claude-haiku-5-5,2026-11-30T11:34:06-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing roommate search), which is exactly what I need as someone who doesn't know anyone in my class yet."
+86,A,6,claude-haiku-5-5,2026-11-30T11:34:11-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process for finding and vetting a roommate, including the official request system, useful questions to ask, and sensible red flags, though I would still confirm deadlines and details with University Housing and Dining."
+87,A,6,claude-haiku-5-5,2026-11-30T11:34:15-06:00,False,"Rating: 6
+Reason: The page gives practical steps for the official roommate search, a useful list of questions to ask before committing, and clear red flags, though I would still confirm the process and deadlines with University Housing and Dining since this site is not affiliated with the university."
+88,A,6,claude-haiku-5-5,2026-11-30T11:34:20-06:00,False,"Rating: 6
+Reason: The page gives practical steps (the mutual request in the official roommate search, a checklist of habits to compare, and a video call before committing), though I would confirm deadlines and the search process directly with University Housing and Dining, since the site notes it is not affiliated with the university."
+89,B,6,claude-haiku-5-5,2026-11-30T11:34:25-06:00,False,"Rating: 6
+Reason: The page gives a concrete, practical path (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing roommate search), which is exactly what I need, though I'd confirm the details with University Housing before relying on them."
+90,B,6,claude-haiku-5-5,2026-11-30T11:34:30-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official housing search), and I need a roommate before assignments are made, though I'd still verify deadlines with University Housing."
+91,B,6,claude-haiku-5-5,2026-11-30T11:34:35-06:00,False,"Rating: 6
+Reason: The page gives a clear, practical sequence (find people on class Instagram pages, vet them with specific questions and a video call, then make a mutual request in the official housing search), which is exactly what I need, though I'd still verify deadlines and details with University Housing myself."
+92,B,6,claude-haiku-5-5,2026-11-30T11:34:41-06:00,False,"Rating: 6
+Reason: The page gives concrete steps I'd follow, like vetting candidates with specific questions and a video call and then making a mutual request in the official housing system, but as an unaffiliated third-party site I'd confirm the process and deadlines with University Housing before relying on it."
+93,A,6,claude-haiku-5-5,2026-11-30T11:34:46-06:00,False,"Rating: 6
+Reason: The page explains how the official roommate search works, gives concrete questions to vet a match, and offers a clear fallback to random assignment, all of which I'd need as a student with no classmates to contact yet."
+94,A,6,claude-haiku-5-5,2026-11-30T11:34:51-06:00,False,"Rating: 6
+Reason: The page clearly explains how the official mutual-request roommate search works, gives concrete questions to vet a match, and offers a sensible fallback of going random, so I would likely follow most of it, though I'd confirm the details with University Housing and Dining since the site is not affiliated with the university."
+95,A,6,claude-haiku-5-5,2026-11-30T11:34:56-06:00,False,"Rating: 6
+Reason: The page gives practical steps for the official roommate search, a useful list of questions to vet a match, and a clear fallback to random assignment, which matches exactly what I need before housing assignments are made."
+96,A,6,claude-haiku-5-5,2026-11-30T11:35:01-06:00,False,"Rating: 6
+Reason: The page gives concrete, practical steps (use the official roommate search, ask the 12 questions, do a video call, and agree on top halls first) that directly address my situation of needing a roommate before I know anyone in my class."
+97,A,6,claude-haiku-5-5,2026-11-30T11:35:05-06:00,False,"Rating: 6
+Reason: The page gives practical steps for the official roommate search, a useful list of questions to vet a match, and a clear fallback to random assignment, all of which I need before housing assignments are made."
+98,B,6,claude-haiku-5-5,2026-11-30T11:35:09-06:00,False,"Rating: 6
+Reason: The page gives a concrete, step-by-step process (find people on class pages, vet them with the 12 questions and a video call, then make a mutual request in the official roommate search) that fits my situation, though I would confirm the details with University Housing since this is an unaffiliated site."
+99,A,6,claude-haiku-5-5,2026-11-30T11:35:14-06:00,False,"Rating: 6
+Reason: The page gives practical steps, like making requests mutual in the official roommate search and asking habit-focused questions before committing, but it's an unaffiliated site (and even labels itself fictional), so I'd confirm the details with University Housing and Dining before relying on it."
+100,B,6,claude-haiku-5-5,2026-11-30T11:35:21-06:00,False,"Rating: 6
+Reason: The page gives a practical, step-by-step process (find people on class pages, vet them with specific questions and a video call, then make a mutual request in the official university search) that I would likely follow, though I'd still want to confirm details with University Housing and Dining."

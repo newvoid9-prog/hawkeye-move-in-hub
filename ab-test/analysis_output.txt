@@ -1,0 +1,7 @@
+trials: 100  valid A: 50  valid B: 50  invalid: []
+models used: ['claude-haiku-5-5']
+A: mean 6.000  sd 0.000  share 6-7 100%  distribution {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 50, 7: 0}
+B: mean 5.980  sd 0.141  share 6-7 98%  distribution {1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 49, 7: 0}
+difference (B - A): -0.020
+Welch t = -1.000, df = 49.0, two-sided p = 0.3222
+Mann-Whitney U = 1225.0, z = -1.000, two-sided p = 0.3173
