@@ -56,6 +56,27 @@ PAGES = [
 ]
 
 
+# A/B test variants (see ab-test-plan.md). Each one differs from its original
+# page in exactly one element, is marked noindex, points its canonical tag at
+# the original, and is left out of the navigation and the sitemap so it never
+# competes with the original in search.
+VARIANTS = [
+    {
+        "file": "roommate-finder-b.html",
+        "source": "roommate-finder.html",
+        "crumb": "Roommate Finder",
+        "title": "University of Iowa Roommate Finder: How to Find a Good Match | Hawkeye Move-In Hub",
+        "description": "How the University of Iowa roommate search works, where admitted Hawkeyes actually find roommates, the 12 questions to ask, and when going random is the smarter call.",
+        "canonical": BASE_URL + "roommate-finder.html",
+        "noindex": True,
+        "replace": (
+            '<p class="lede">Most admitted Hawkeyes have to name a roommate before they have met anyone in their class. Here is where to look, how to vet a match, and how to decide if random is the better bet.</p>',
+            '<p class="lede">The short answer: find people on your class Instagram pages, vet them with the 12 questions below and one video call, then make it official with a mutual request in the University Housing roommate search. If no one clicks, going random is a safe choice.</p>',
+        ),
+    },
+]
+
+
 def asset_version(path):
     """Short content hash so browsers fetch a changed file instead of a cached copy."""
     return hashlib.sha1((ROOT / path).read_bytes()).hexdigest()[:8]
@@ -129,7 +150,7 @@ def _strip_tags(text):
     return "".join(out)
 
 
-def load_source(file):
+def load_source(file, replace=None):
     """Each _src file holds the page body, optionally followed by an FAQ block.
 
     FAQ block format, after a line containing only '<!-- FAQ -->':
@@ -137,6 +158,10 @@ def load_source(file):
         A: answer html
     """
     raw = (ROOT / "_src" / file).read_text()
+    if replace:
+        old, new = replace
+        assert raw.count(old) == 1, "variant text to replace must appear exactly once"
+        raw = raw.replace(old, new)
     body, _, faq_raw = raw.partition("<!-- FAQ -->")
     faqs, question = [], None
     for line in faq_raw.splitlines():
@@ -150,7 +175,7 @@ def load_source(file):
 
 
 def render(page):
-    body, faqs = load_source(page["file"])
+    body, faqs = load_source(page.get("source", page["file"]), page.get("replace"))
     body = body.replace("{{FAQ}}", faq_html(faqs))
     return f"""<!doctype html>
 <html lang="en">
@@ -159,7 +184,7 @@ def render(page):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{html.escape(page["title"])}</title>
   <meta name="description" content="{html.escape(page["description"])}">
-  <link rel="canonical" href="{page_url(page["file"])}">
+  <link rel="canonical" href="{page.get("canonical", page_url(page["file"]))}">{'\n  <meta name="robots" content="noindex, follow">' if page.get("noindex") else ''}
   <meta property="og:title" content="{html.escape(page["title"])}">
   <meta property="og:description" content="{html.escape(page["description"])}">
   <meta property="og:url" content="{page_url(page["file"])}">
@@ -222,7 +247,7 @@ def write_sitemap():
 
 
 if __name__ == "__main__":
-    for page in PAGES:
+    for page in PAGES + VARIANTS:
         (ROOT / page["file"]).write_text(render(page))
     write_sitemap()
-    print(f"Built {len(PAGES)} pages and sitemap.xml")
+    print(f"Built {len(PAGES)} pages, {len(VARIANTS)} test variant(s) and sitemap.xml")
