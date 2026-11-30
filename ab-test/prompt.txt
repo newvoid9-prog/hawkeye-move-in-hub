@@ -1,0 +1,10 @@
+You are an incoming first-year student who was just admitted to the University of Iowa for fall 2027. You do not know anyone in your class yet, and you need to find a roommate before housing assignments are made. You searched Google for "university of iowa roommate finder" and clicked on the page below.
+
+Read the page. Then answer this question: on a scale from 1 (definitely not) to 7 (definitely yes), how likely are you to use this page's advice to find your roommate?
+
+Reply in exactly this format:
+Rating: <a whole number from 1 to 7>
+Reason: <one sentence>
+
+PAGE:
+{PAGE}
