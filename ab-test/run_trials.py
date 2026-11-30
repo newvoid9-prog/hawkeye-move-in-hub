@@ -1,8 +1,8 @@
 """Runs the AI-visitor A/B test described in ab-test-plan.md.
 
 Each trial is a brand-new, single-turn Claude Code session in print mode:
-same model, same system prompt, tools turned off, no session saved, so no
-trial can see any other trial. The only thing that changes between trials is
+same model, same system prompt, tools turned off, no user or project settings
+loaded, no session saved, so no trial can see any other trial. The only thing that changes between trials is
 the page text (version A or B), taken from the pre-committed assignments.csv.
 Every raw output is written to results.jsonl before anything is parsed.
 
@@ -29,6 +29,7 @@ for row in csv.DictReader(open(HERE / "assignments.csv")):
     started = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
     proc = subprocess.run(
         ["claude", "-p", prompt, "--model", MODEL, "--tools", "",
+         "--setting-sources", "", "--exclude-dynamic-system-prompt-sections",
          "--system-prompt", SYSTEM, "--no-session-persistence",
          "--output-format", "json"],
         capture_output=True, text=True, cwd="/tmp", timeout=300,

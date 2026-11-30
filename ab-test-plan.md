@@ -20,7 +20,7 @@ Visitors shown version B will rate themselves **more likely to use the page's ad
 
 ## Model, persona, prompt and assignment
 
-- **Model:** Claude Haiku 5.5 (`claude-haiku-5-5`), called through the Claude Code command-line tool (version 2.1.183) in print mode. The same model and settings are used for every trial. Tools are turned off, the system prompt is fixed ("You are a helpful assistant."), and no session is saved, so **every trial is a fresh conversation with no memory of earlier trials.**
+- **Model:** Claude Haiku 5.5 (`claude-haiku-5-5`), called through the Claude Code command-line tool (version 2.1.183) in print mode. The same model and settings are used for every trial. Tools are turned off, no user or project settings are loaded, the system prompt is fixed ("You are a helpful assistant."), and no session is saved, so **every trial is a fresh conversation with no memory of earlier trials.** The tool still adds the account email and today's date as background context; this is identical in every trial.
 - **Persona and task:** the exact prompt is in `ab-test/prompt.txt`. The visitor is an admitted fall-2027 Iowa student who needs a roommate and arrived from a Google search for "university of iowa roommate finder."
 - **Page shown:** the full visible text of the page (`ab-test/page_A.txt` or `ab-test/page_B.txt`), extracted the same way for both versions and pasted into the prompt where `{PAGE}` appears. The two files differ in exactly one line, the lede.
 - **Assignment:** decided **before** running anything. `ab-test/assignments.csv` lists trials 1 to 100. Exactly 50 are A and 50 are B, shuffled by Python's random number generator with seed 20261130. It is committed with this plan.
