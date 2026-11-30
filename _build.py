@@ -60,6 +60,12 @@ PAGES = [
         "description": "How University of Iowa move-in works: picking your 30-minute time slot, move-in days and hours, capacity by hall, what comes in your room, summer deadlines and a packing checklist.",
     },
     {
+        "file": "hillcrest-hall.html",
+        "crumb": "Hillcrest Hall",
+        "title": "Hillcrest Hall, University of Iowa: Rooms, 2026-27 Rates and Dining | Hawkeye Move-In Hub",
+        "description": "Hillcrest Hall at the University of Iowa: every 2026-27 room rate, the dining hall downstairs, private bathroom options, walk times from the west side and who it fits best.",
+    },
+    {
         "file": "make-friends-before-college.html",
         "crumb": "Make Friends",
         "title": "How to Make Friends Before College Starts: 6 Things That Work | Hawkeye Move-In Hub",
