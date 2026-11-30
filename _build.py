@@ -54,6 +54,12 @@ PAGES = [
         "description": "Mayflower Hall at the University of Iowa: suite bathrooms, in-suite kitchens, 2026-27 room rates, the Block 50 meal plan math, walk times and bus routes, and who should pick it.",
     },
     {
+        "file": "move-in-checklist.html",
+        "crumb": "Move-In Guide",
+        "title": "University of Iowa Move-In: How It Works, Dates and Packing Checklist | Hawkeye Move-In Hub",
+        "description": "How University of Iowa move-in works: picking your 30-minute time slot, move-in days and hours, capacity by hall, what comes in your room, summer deadlines and a packing checklist.",
+    },
+    {
         "file": "make-friends-before-college.html",
         "crumb": "Make Friends",
         "title": "How to Make Friends Before College Starts: 6 Things That Work | Hawkeye Move-In Hub",
